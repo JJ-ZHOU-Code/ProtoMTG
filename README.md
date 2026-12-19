@@ -56,3 +56,20 @@ To assist researchers unfamiliar with multi-task learning in understanding the p
 - coefs: The dictionary for configuring relevant hyperparameters in the paper.
     - act: the weight of activation loss
     - div: the weight of diversity loss
+
+## Citation
+
+If you use this code in your research, please cite our [IEEE TMI 2026 paper](https://doi.org/10.1109/TMI.2025.3618446).
+
+```bibtex
+@article{zhou2026protomtg,
+  title     = {{ProtoMTG: Prototypical Multi-Task Learning for the Generation of Multiple Stained Immunohistochemical Images}},
+  author    = {Zhou, Junjie and Krylov, Andrey and Sheng, Jianpeng and Zhu, Qi and Shao, Wei and Zhang, Daoqiang},
+  journal   = {IEEE Transactions on Medical Imaging},
+  year      = {2026},
+  volume    = {45},
+  number    = {3},
+  pages     = {1127--1139},
+  doi       = {10.1109/TMI.2025.3618446}
+}
+```
