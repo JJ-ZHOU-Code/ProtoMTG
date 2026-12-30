@@ -14,6 +14,13 @@
 
 ---
 
+## Dataset
+
+The mIHC dataset has been reorganized. It is available on Baidu Netdisk:
+
+Download: https://pan.baidu.com/s/19TSMyMZJ4dxTa5T4IooQ8A Extraction code: 6ena 
+
+
 ## Get Started
 The project dependencies can be installed:
 
